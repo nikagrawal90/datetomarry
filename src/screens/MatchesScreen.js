@@ -15,7 +15,7 @@ const SAMPLE_MATCHES = [
     name: 'Sarah',
     age: 28,
     photo: 'https://picsum.photos/200/200?random=1',
-    lastMessage: 'That sounds amazing! I'd love to...',
+    lastMessage: "That sounds amazing! I'd love to...",
     timestamp: '2m ago',
     unread: true,
   },
